@@ -1,23 +1,23 @@
 ## Packages
 
 - `org.idpass.smartscanner.lib.config`
-  - [`BarcodeFormat`](#orgidpasssmartscannerlibconfigbarcodeformat)
-  - [`BarcodeOptions`](#orgidpasssmartscannerlibconfigbarcodeoptions)
-  - [`Config`](#orgidpasssmartscannerlibconfigconfig)
-  - [`Fonts`](#orgidpasssmartscannerlibconfigfonts)
-  - [`ImageResultType`](#orgidpasssmartscannerlibconfigimageresulttype)
-  - [`Modes`](#orgidpasssmartscannerlibconfigmodes)
-  - [`MrzFormat`](#orgidpasssmartscannerlibconfigmrzformat)
-  - [`ScannerOptions`](#orgidpasssmartscannerlibconfigscanneroptions)
-  - [`ScannerSize`](#orgidpasssmartscannerlibconfigscannersize)
-  - [`ScannerType`](#orgidpasssmartscannerlibconfigscannertype)
+  - [`BarcodeFormat`][BarcodeFormat]
+  - [`BarcodeOptions`][BarcodeOptions]
+  - [`Config`][Config]
+  - [`Fonts`][Fonts]
+  - [`ImageResultType`][ImageResultType]
+  - [`Modes`][Modes]
+  - [`MrzFormat`][MrzFormat]
+  - [`ScannerOptions`][ScannerOptions]
+  - [`ScannerSize`][ScannerSize]
+  - [`ScannerType`][ScannerType]
 
 - `org.idpass.smartscanner.lib.extensions`
-  - `Context`
-  - `Image`
-  - `Network`
-  - `Number`
-  - `String`
+  - [`Context`][Context]
+  - [`Image`][Image]
+  - [`Network`][Network]
+  - [`Number`][Number]
+  - [`String`][String]
 
 - `org.idpass.smartscanner.lib.platform`
   - `AnalyzerType`
@@ -66,16 +66,16 @@ Data class to hold configuration for barcode scanning.
 
 | Parameter            | Type           | Default | Description |
 | -------------------- | :------------: | :-----: | ----------- |
-| `barcodeFormats`     | `List<String>` | `null`  | Values are valid [`BarcodeFormat`](#orgidpasssmartscannerlibconfigbarcodeformat) strings. |
-| `barcodeScannerSize` | `String`       | `null`  | Value is a valid [`ScannerSize`](#orgidpasssmartscannerlibconfigscannersize) string. |
+| `barcodeFormats`     | `List<String>` | `null`  | Values are valid [`BarcodeFormat`][BarcodeFormat] strings. |
+| `barcodeScannerSize` | `String`       | `null`  | Value is a valid [`ScannerSize`][ScannerSize] string. |
 | `idPassLiteSupport`  | `Boolean`      | `null`  |             |
 
 **Static properties:**
 
-| Property                           | Type             | Description |
-| ---------------------------------- | :--------------: | ----------- |
-| `BarcodeOptions.default`           | `BarcodeOptions` | Default barcode options. |
-| `BarcodeOptoins.defaultIdPassLite` | `BarcodeOptions` | Default barcode options for ID PASS Lite scanning. |
+| Property                           | Type                               | Description |
+| ---------------------------------- | :--------------------------------: | ----------- |
+| `BarcodeOptions.default`           | [`BarcodeOptions`][BarcodeOptions] | Default barcode options. |
+| `BarcodeOptoins.defaultIdPassLite` | [`BarcodeOptions`][BarcodeOptions] | Default barcode options for ID PASS Lite scanning. |
 
 ### `org.idpass.smartscanner.lib.config.Config`
 
@@ -83,20 +83,20 @@ Data class to hold configuration for the SmartScanner user interface.
 
 **Constructor parameters:**
 
-| Parameter         | Type      | Default | Description |
-| ----------------- | :-------: | :-----: | ----------- |
-| `background`      | `String`  | `null`  |             |
-| `font`            | `String`  | `null`  |             |
-| `imageResultType` | `String`  | `null`  |             |
-| `label`           | `String`  | `null`  |             |
-| `isManualCapture` | `Boolean` | `null`  |             |
-| `branding`        | `Boolean` | `null`  |             |
+| Parameter         | Type                                  | Default | Description |
+| ----------------- | :-----------------------------------: | :-----: | ----------- |
+| `background`      | `String`                              | `null`  |             |
+| `font`            | `String`                              | `null`  |             |
+| `imageResultType` | [`ImageResultType`][ImageResultType]  | `null`  |             |
+| `label`           | `String`                              | `null`  |             |
+| `isManualCapture` | `Boolean`                             | `null`  |             |
+| `branding`        | `Boolean`                             | `null`  |             |
 
 **Static properties:**
 
-| Property         | Type                                              | Description |
-| ---------------- | :-----------------------------------------------: | ----------- |
-| `Config.default` | [`Config`](#orgidpasssmartscannerlibconfigconfig) |             |
+| Property         | Type               | Description |
+| ---------------- | :----------------: | ----------- |
+| `Config.default` | [`Config`][Config] |             |
 
 ### `org.idpass.smartscanner.lib.config.Fonts`
 
@@ -124,7 +124,7 @@ Enumeration of supported SmartScanner capturing mode.
 
 Enumeration of supported MRZ formats.
 
-- `MrzFormat.MRP`
+- [`MrzFormat.MRP`](https://www.doubango.org/SDKs/mrz/docs/MRZ_parser.html#parsing-td3-format)
 - [`MrzFormat.MRTD_TD1`](https://www.doubango.org/SDKs/mrz/docs/MRZ_parser.html#parsing-td1-format)
 - [`MrzFormat.MRTD_TD2`](https://www.doubango.org/SDKs/mrz/docs/MRZ_parser.html#parsing-td2-format)
 - [`MrzFormat.MRV_A`](https://www.doubango.org/SDKs/mrz/docs/MRZ_parser.html#parsing-mrva-format)
@@ -136,32 +136,34 @@ Data class for configuration for the SmartScanner.
 
 **Constructor parameters:**
 
-| Parameter        | Type                                                              | Default     | Description |
-| ---------------- | :---------------------------------------------------------------: | :---------: | ----------- |
-| `mode`           | [`Modes`](#orgidpasssmartscannerlibconfigmodes)                   | `Modes.MRZ` |             |
-| `config`         | [`Config`](#orgidpasssmartscannerlibconfigconfig)                 | `null`      |             |
-| `mrzFormat`      | [`MrzFormat`](#orgidpasssmartscannerlibconfigmrzformat)           | `null`      |             |
-| `barcodeOptions` | [`BarcodeOptions`](#orgidpasssmartscannerlibconfigbarcodeoptions) | `null`      |             |
+| Parameter        | Type                               | Default     | Description |
+| ---------------- | :--------------------------------: | :---------: | ----------- |
+| `mode`           | [`Modes`][Modes]                   | `Modes.MRZ` |             |
+| `config`         | [`Config`][Config]                 | `null`      |             |
+| `mrzFormat`      | [`MrzFormat`][MrzFormat]           | `null`      |             |
+| `barcodeOptions` | [`BarcodeOptions`][BarcodeOptions] | `null`      |             |
 
 **Static properties:**
 
-| Property                              | Type                                                              | Description |
-| ------------------------------------- | :---------------------------------------------------------------: | ----------- |
-| `ScannerOptions.defaultForBarcode`    | [`ScannerOptions`](#orgidpasssmartscannerlibconfigscanneroptions) | Default options when scanning for barcode. |
-| `ScannerOptions.defaultForMRZ`        | [`ScannerOptions`](#orgidpasssmartscannerlibconfigscanneroptions) | Default options when scanning for MRZ. |
-| `ScannerOptions.defaultForIdPassLite` | [`ScannerOptions`](#orgidpasssmartscannerlibconfigscanneroptions) | Default options when scanning ID PASS Lite cards. |
+| Property                              | Type                               | Description |
+| ------------------------------------- | :--------------------------------: | ----------- |
+| `ScannerOptions.defaultForBarcode`    | [`ScannerOptions`][ScannerOptions] | Default options when scanning for barcode. |
+| `ScannerOptions.defaultForMRZ`        | [`ScannerOptions`][ScannerOptions] | Default options when scanning for MRZ. |
+| `ScannerOptions.defaultForIdPassLite` | [`ScannerOptions`][ScannerOptions] | Default options when scanning ID PASS Lite cards. |
 
 **Static methods:**
 
-- `ScannerOptions.sampleMrz()` : Creates a new `ScannerOptions` for MRZ scanning configured with the provided parameters.
+- `ScannerOptions.sampleMrz()` : Creates a new [`ScannerOptions`][ScannerOptions] for MRZ scanning configured with the provided parameters.
   - **Parameters**:
-    - `config` : [`Config`](#orgidpasssmartscannerlibconfigconfig)
-    - `mrzFormat` : [`MrzFormat`](#orgidpasssmartscannerlibconfigmrzformat)
+    - `config` : [`Config`][Config]
+    - `mrzFormat` : [`MrzFormat`][MrzFormat]
+  - **Returns:** [`ScannerOptions`][ScannerOptions]
 
-- `ScannerOptions.sampleBarcode()` : Creates a new `ScannerOptions` for barcode and ID PASS Lite scanning configured with the provided parameters.
+- `ScannerOptions.sampleBarcode()` : Creates a new [`ScannerOptions`][ScannerOptions] for barcode and ID PASS Lite scanning configured with the provided parameters.
   - **Parameters:**
-    - `config` : [`Config`](#orgidpasssmartscannerlibconfigconfig)
-    - `barcodeOptions` : [`BarcodeOptions`](#orgidpasssmartscannerlibconfigbarcodeoptions)
+    - `config` : [`Config`][Config]
+    - `barcodeOptions` : [`BarcodeOptions`][BarcodeOptions]
+  - **Returns:** [`ScannerOptions`][ScannerOptions]
 
 ### `org.idpass.smartscanner.lib.config.ScannerSize`
 
@@ -182,8 +184,130 @@ Enumeration of supported scanner types.
 
 **Static properties:**
 
-| Property                        | Type                                                              | Description |
-| ------------------------------- | :---------------------------------------------------------------: | ----------- |
-| `ScannerType.barcodeOptions`    | [`ScannerOptions`](#orgidpasssmartscannerlibconfigscanneroptions) | Default options when scanning for barcode. |
-| `ScannerType.idPassLiteOptions` | [`ScannerOptions`](#orgidpasssmartscannerlibconfigscanneroptions) | Default options when scanning ID PASS Lite cards. |
-| `ScannerType.mrzOptions`        | [`ScannerOptions`](#orgidpasssmartscannerlibconfigscanneroptions) | Default options when scanning for MRZ. |
+| Property                        | Type                               | Description |
+| ------------------------------- | :--------------------------------: | ----------- |
+| `ScannerType.barcodeOptions`    | [`ScannerOptions`][ScannerOptions] | Default options when scanning for barcode. |
+| `ScannerType.idPassLiteOptions` | [`ScannerOptions`][ScannerOptions] | Default options when scanning ID PASS Lite cards. |
+| `ScannerType.mrzOptions`        | [`ScannerOptions`][ScannerOptions] | Default options when scanning for MRZ. |
+
+-----
+
+### `org.idpass.smartscanner.lib.extensions.Context`
+
+Extends the [`Context`][android:Context] class with additional methods.
+
+#### Context extension methods
+
+- `hideKeyboard()` : Hides the virtual keyboard for the given [`View`][android:View].
+  - **Parameters:**
+    - `view` : [`View`][android:View]
+  - **Returns:** `void`
+
+### `org.idpass.smartscanner.lib.extensions.Image`
+
+Extends the [`Bitmap`][android:Bitmap], [`Image`][android:Image], and `String` classes with additional methods.
+
+#### Bitmap extension methods
+
+- `cacheImageToLocal()` : Caches a [`Bitmap`][android:Bitmap] into the file system, with rotation and quality modifications.
+  - **Parameters:**
+    - `localPath` : `String`. The path where the image will be written to.
+    - `rotation` : `Int`, default: `0`. How much to rotate, in degrees. Accepts values from `0` to `360`.
+    - `quality` : `Int`, default: `100`. Accepts values from `0` to `100`.
+  - **Return:** `void`
+
+- `resizeBitmap()` : Resizes a [`Bitmap`][android:Bitmap] into the provided dimensions.
+  - **Parameters:**
+    - `newWidth` : `Int`
+    - `newHeight` : `Int`
+  - **Return:** : [`Bitmap`][android:Bitmap]
+
+- `encodeBase64()` : Encodes a [`Bitmap`][android:Bitmap] into Base64.
+  - **Parameters:**
+    - `rotation` : `Int`, default: `0`. How much to rotate, in degrees. Accepts values from `0` to `360`.
+  - **Return:** `String`, the Base64 representation of the image.
+
+- `rotate()` : Rotates a [`Bitmap`][android:Bitmap].
+  - **Parameters:**
+    - `rotation`: `Int`, default: `0`. How much to rotate, in degrees. Accepts values from `0` to `360`.
+  - **Return:**: [`Bitmap`][android:Bitmap]
+
+#### Image extension methods
+
+- `toBitmap()` : Converts an [`Image`][android:Image] object into a [`Bitmap`][android:Bitmap] object.
+  - **Parameters:**
+    - `rotation`: `Int`, default: `0`. How much to rotate, in degrees. Accepts values from `0` to `360`.
+  - **Return:** [`Bitmap`][android:Bitmap]
+
+#### String extension methods
+
+- `decodeBase64()` : Decodes a [`Bitmap`][android:Bitmap] from a Base64 `String`.
+  - **Parameters:** None
+  - **Return:** [`Bitmap`][android:Bitmap], the decoded image.
+
+- `toBitmap()` : Reads the file in file system path represented by the `String` as a [`Bitmap`][android:Bitmap].
+  - **Parameters:** None
+  - **Return:** [`Bitmap`][android:Bitmap], the read image.
+
+### `org.idpass.smartscanner.lib.extensions.Network`
+
+Extends the [`Context`][android:Context] class with additional methods related to network connectivity.
+
+#### Context extension methods
+
+- `getConnectionType()` : Returns the current connection type.
+  - **Parameters:** None
+  - **Return:** `Int`
+    - `0`: No connection
+    - `1`: Cellular / mobile data
+    - `2`: Wifi
+    - `3`: VPN
+
+### `org.idpass.smartscanner.lib.extensions.Number`
+
+Extends the `Int` and `Double` classes with additional methods.
+
+### Int extension methods
+
+- `Int.noValue()` : Static method that returns `0`.
+
+### Double extension methods
+
+- `Double.noValue()` : Static method that returns `0.0`.
+
+### `org.idpass.smartscanner.lib.extensions.String`
+
+Extends the `String` class with additional methods.
+
+### String extension methods
+
+- `String.empty()`: Static method that returns an empty string `""`.
+- `String.space()`: Static method that returns a space `" "`.
+- `String.formatToSimpleDate()` : Static method that formats a given date.
+  - **Parameters:**
+    - `date` : [`Date`][android:Date]
+  - **Return:** `String` representation of the date in `yyyyMMddHHmmss` format.
+
+<!-- Links -->
+[BarcodeFormat]: #orgidpasssmartscannerlibconfigbarcodeformat
+[BarcodeOptions]: #orgidpasssmartscannerlibconfigbarcodeoptions
+[Config]: #orgidpasssmartscannerlibconfigconfig
+[Fonts]: #orgidpasssmartscannerlibconfigfonts
+[ImageResultType]: #orgidpasssmartscannerlibconfigimageresulttype
+[Modes]: #orgidpasssmartscannerlibconfigmodes
+[MrzFormat]: #orgidpasssmartscannerlibconfigmrzformat
+[ScannerOptions]: #orgidpasssmartscannerlibconfigscanneroptions
+[ScannerSize]: #orgidpasssmartscannerlibconfigscannersize
+[ScannerType]: #orgidpasssmartscannerlibconfigscannertype
+
+[Context]: #orgidpasssmartscannerlibextensionscontext
+[Image]: #orgidpasssmartscannerlibextensionsimage
+[Network]: #orgidpasssmartscannerlibextensionsnetwork
+[Number]: #orgidpasssmartscannerlibextensionsnumber
+[String]: #orgidpasssmartscannerlibextensionsstring
+
+[android:Context]: https://developer.android.com/reference/android/content/Context
+[android:View]: https://developer.android.com/reference/android/view/View
+[android:Bitmap]: https://developer.android.com/reference/android/view/View
+[android:Image]: https://developer.android.com/reference/android/media/Image
+[android:Date]: https://developer.android.com/reference/java/util/Date
