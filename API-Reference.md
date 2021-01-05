@@ -145,8 +145,8 @@ Data class for configuration for the SmartScanner.
 
 **Static properties:**
 
-| Property                              | Type                                                              | Description  |
-| ------------------------------------- | :---------------------------------------------------------------: |              |
+| Property                              | Type                                                              | Description |
+| ------------------------------------- | :---------------------------------------------------------------: | ----------- |
 | `ScannerOptions.defaultForBarcode`    | [`ScannerOptions`](#orgidpasssmartscannerlibconfigscanneroptions) | Default options when scanning for barcode. |
 | `ScannerOptions.defaultForMRZ`        | [`ScannerOptions`](#orgidpasssmartscannerlibconfigscanneroptions) | Default options when scanning for MRZ. |
 | `ScannerOptions.defaultForIdPassLite` | [`ScannerOptions`](#orgidpasssmartscannerlibconfigscanneroptions) | Default options when scanning ID PASS Lite cards. |
@@ -182,8 +182,8 @@ Enumeration of supported scanner types.
 
 **Static properties:**
 
-| Property                        | Type                                                              | Description  |
-| ------------------------------- | :---------------------------------------------------------------: |              |
+| Property                        | Type                                                              | Description |
+| ------------------------------- | :---------------------------------------------------------------: | ----------- |
 | `ScannerType.barcodeOptions`    | [`ScannerOptions`](#orgidpasssmartscannerlibconfigscanneroptions) | Default options when scanning for barcode. |
 | `ScannerType.idPassLiteOptions` | [`ScannerOptions`](#orgidpasssmartscannerlibconfigscanneroptions) | Default options when scanning ID PASS Lite cards. |
 | `ScannerType.mrzOptions`        | [`ScannerOptions`](#orgidpasssmartscannerlibconfigscanneroptions) | Default options when scanning for MRZ. |
