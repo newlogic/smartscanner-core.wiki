@@ -4,6 +4,6 @@
 
 ### Table of Contents
 
-- [API Reference](https://github.com/idpass/idpass-smart-scanner-core/wiki/API-Reference)
-- [Result fields reference](https://github.com/idpass/idpass-smart-scanner-core/wiki/Result-fields-reference)
-- [Building from source](https://github.com/idpass/idpass-smart-scanner-core/wiki/Building-from-source)
+- [API Reference](https://github.com/idpass/smartscanner-core/wiki/API-Reference)
+- [Result fields reference](https://github.com/idpass/smartscanner-core/wiki/Result-fields-reference)
+- [Building from source](https://github.com/idpass/smartscanner-core/wiki/Building-from-source)
