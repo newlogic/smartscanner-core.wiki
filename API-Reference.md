@@ -6,11 +6,11 @@
   - [`Config`](#orgidpasssmartscannerlibconfigconfig)
   - [`Fonts`](#orgidpasssmartscannerlibconfigfonts)
   - [`ImageResultType`](#orgidpasssmartscannerlibconfigimageresulttype)
-  - `Modes`
-  - `MrzFormat`
-  - `ScannerOptions`
-  - `ScannerSize`
-  - `ScannerType`
+  - [`Modes`](#orgidpasssmartscannerlibconfigmodes)
+  - [`MrzFormat`](#orgidpasssmartscannerlibconfigmrzformat)
+  - [`ScannerOptions`](#orgidpasssmartscannerlibconfigscanneroptions)
+  - [`ScannerSize`](#orgidpasssmartscannerlibconfigscannersize)
+  - [`ScannerType`](#orgidpasssmartscannerlibconfigscannertype)
 
 - `org.idpass.smartscanner.lib.extensions`
   - `Context`
@@ -94,9 +94,9 @@ Data class to hold configuration for the SmartScanner user interface.
 
 **Static properties:**
 
-| Property         | Type     | Description |
-| ---------------- | :------: | ----------- |
-| `Config.default` | `Config` |             |
+| Property         | Type                                              | Description |
+| ---------------- | :-----------------------------------------------: | ----------- |
+| `Config.default` | [`Config`](#orgidpasssmartscannerlibconfigconfig) |             |
 
 ### `org.idpass.smartscanner.lib.config.Fonts`
 
@@ -112,3 +112,78 @@ Enumeration of supported image result types.
 
 - `ImageResultType.PATH` : The image will be saved in the file system and return the path to the file.
 - `ImageResultType.BASE_64` : The image will be encoded in Base64 format and returned.
+
+### `org.idpass.smartscanner.lib.config.Modes`
+
+Enumeration of supported SmartScanner capturing mode.
+
+- `Modes.BARCODE` : Capture barcode and ID PASS Lite cards.
+- `Modes.MRZ` : Capture MRZ.
+
+### `org.idpass.smartscanner.lib.config.MrzFormat`
+
+Enumeration of supported MRZ formats.
+
+- `MrzFormat.MRP`
+- [`MrzFormat.MRTD_TD1`](https://www.doubango.org/SDKs/mrz/docs/MRZ_parser.html#parsing-td1-format)
+- [`MrzFormat.MRTD_TD2`](https://www.doubango.org/SDKs/mrz/docs/MRZ_parser.html#parsing-td2-format)
+- [`MrzFormat.MRV_A`](https://www.doubango.org/SDKs/mrz/docs/MRZ_parser.html#parsing-mrva-format)
+- [`MrzFormat.MRV_B`](https://www.doubango.org/SDKs/mrz/docs/MRZ_parser.html#parsing-mrvb-format)
+
+### `org.idpass.smartscanner.lib.config.ScannerOptions`
+
+Data class for configuration for the SmartScanner.
+
+**Constructor parameters:**
+
+| Parameter        | Type                                                              | Default     | Description |
+| ---------------- | :---------------------------------------------------------------: | :---------: | ----------- |
+| `mode`           | [`Modes`](#orgidpasssmartscannerlibconfigmodes)                   | `Modes.MRZ` |             |
+| `config`         | [`Config`](#orgidpasssmartscannerlibconfigconfig)                 | `null`      |             |
+| `mrzFormat`      | [`MrzFormat`](#orgidpasssmartscannerlibconfigmrzformat)           | `null`      |             |
+| `barcodeOptions` | [`BarcodeOptions`](#orgidpasssmartscannerlibconfigbarcodeoptions) | `null`      |             |
+
+**Static properties:**
+
+| Property                              | Type                                                              | Description  |
+| ------------------------------------- | :---------------------------------------------------------------: |              |
+| `ScannerOptions.defaultForBarcode`    | [`ScannerOptions`](#orgidpasssmartscannerlibconfigscanneroptions) | Default options when scanning for barcode. |
+| `ScannerOptions.defaultForMRZ`        | [`ScannerOptions`](#orgidpasssmartscannerlibconfigscanneroptions) | Default options when scanning for MRZ. |
+| `ScannerOptions.defaultForIdPassLite` | [`ScannerOptions`](#orgidpasssmartscannerlibconfigscanneroptions) | Default options when scanning ID PASS Lite cards. |
+
+**Static methods:**
+
+- `ScannerOptions.sampleMrz()` : Creates a new `ScannerOptions` for MRZ scanning configured with the provided parameters.
+  - **Parameters**:
+    - `config` : [`Config`](#orgidpasssmartscannerlibconfigconfig)
+    - `mrzFormat` : [`MrzFormat`](#orgidpasssmartscannerlibconfigmrzformat)
+
+- `ScannerOptions.sampleBarcode()` : Creates a new `ScannerOptions` for barcode and ID PASS Lite scanning configured with the provided parameters.
+  - **Parameters:**
+    - `config` : [`Config`](#orgidpasssmartscannerlibconfigconfig)
+    - `barcodeOptions` : [`BarcodeOptions`](#orgidpasssmartscannerlibconfigbarcodeoptions)
+
+### `org.idpass.smartscanner.lib.config.ScannerSize`
+
+Enumeration of supported sizes for the scanner UI.
+
+- `ScannerSize.SMALL`
+- `ScannerSize.MEDIUM`
+- `ScannerSize.LARGE`
+- `ScannerSize.CUSTOM_QR`
+
+### `org.idpass.smartscanner.lib.config.ScannerType`
+
+Enumeration of supported scanner types.
+
+- `ScannerType.BARCODE` : For barcode scanning.
+- `ScannerType.IDPASS_LITE` : For ID PASS Lite scanning.
+- `ScannerType.MRZ` : For MRZ scanning.
+
+**Static properties:**
+
+| Property                        | Type                                                              | Description  |
+| ------------------------------- | :---------------------------------------------------------------: |              |
+| `ScannerType.barcodeOptions`    | [`ScannerOptions`](#orgidpasssmartscannerlibconfigscanneroptions) | Default options when scanning for barcode. |
+| `ScannerType.idPassLiteOptions` | [`ScannerOptions`](#orgidpasssmartscannerlibconfigscanneroptions) | Default options when scanning ID PASS Lite cards. |
+| `ScannerType.mrzOptions`        | [`ScannerOptions`](#orgidpasssmartscannerlibconfigscanneroptions) | Default options when scanning for MRZ. |
