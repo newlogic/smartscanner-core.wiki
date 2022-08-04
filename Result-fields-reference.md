@@ -14,7 +14,18 @@ The [IDPassLiteResult](https://github.com/newlogic/smartscanner-core/blob/fff13a
 
 #### Fields
 * `card` (`Card`) : A representation of an ID PASS Card
-* `raw` (`List<Byte>`) : The QR code value as it was encoded as byte array
+* `raw` (`List<Byte>`) : The QR code value as it was encoded as byte list
+
+#### Card
+* `reader` (`IDPassReader`) : The ID Pass reader instance
+* `cards` (`IDPassCards`) : The ID Pass cards instance
+* `privateCardDetails` (`CardDetails`) : The private card details
+* `publicCardDetails` (`CardDetails`) : The public card details
+* `isAuthenticated` (`boolean`) : Signifies that card is authenticated
+* `cardPublicKey` (`byte[]`) : The card public key as byte array
+* `cardAsByte` (`byte[]`) : The card as byte array
+* `scale` (`int`) : The scale of number of pixels per module
+* `margin` (`int`) : The margin of QR Code
 
 ## MRZResult
 
