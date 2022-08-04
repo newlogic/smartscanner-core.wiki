@@ -16,7 +16,7 @@ The [IDPassLiteResult](https://github.com/newlogic/smartscanner-core/blob/fff13a
 * `card` (`Card`) : A representation of an ID PASS Card
 * `raw` (`List<Byte>`) : The QR code value as it was encoded as byte list
 
-#### Card
+#### Card 
 * `reader` (`IDPassReader`) : The ID Pass reader instance
 * `cards` (`IDPassCards`) : The ID Pass cards instance
 * `privateCardDetails` (`CardDetails`) : The private card details
@@ -26,6 +26,8 @@ The [IDPassLiteResult](https://github.com/newlogic/smartscanner-core/blob/fff13a
 * `cardAsByte` (`byte[]`) : The card as byte array
 * `scale` (`int`) : The scale of number of pixels per module
 * `margin` (`int`) : The margin of QR Code
+
+> ##### See more info on [Card](https://github.com/idpass/idpass-lite-java/blob/develop/src/main/java/org/idpass/lite/Card.java) class
 
 ## MRZResult
 
