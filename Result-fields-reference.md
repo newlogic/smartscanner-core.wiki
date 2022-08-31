@@ -27,7 +27,8 @@ The [IDPassLiteResult](https://github.com/newlogic/smartscanner-core/blob/fff13a
 * `scale` (`int`) : The scale of number of pixels per module
 * `margin` (`int`) : The margin of QR Code
 
-> ##### See more info on [Card](https://github.com/idpass/idpass-lite-java/blob/develop/src/main/java/org/idpass/lite/Card.java) class
+> ##### See more info on [Card](https://github.com/idpass/idpass-lite-java/blob/develop/src/main/java/org/idpass/lite/Card.java) and  [CardDetails](https://github.com/idpass/idpass-lite/blob/develop/lib/src/proto/idpasslite.proto#L167) class
+
 
 ## MRZResult
 
