@@ -16,11 +16,7 @@ val intent = Intent(this, SmartScannerActivity::class.java)
 val scannerOptions = ScannerOptions(
                 mode = Modes.QRCODE.value,
                 language = Language.EN,
-                qrCodeOptions = QRcodeOptions(
-                    isJson = true,
-                    isGzipped = true,
-                    jsonPath = "testtest/test"
-                ),
+                qrCodeOptions = QRcodeOptions(isJson = true),
                 config = Config(
                     branding = true,
                     imageResultType = ImageResultType.PATH.value,
