@@ -109,6 +109,12 @@ Data class to hold configuration for the SmartScanner user interface.
 | `label`           | `String`                              | `null`  |             |
 | `isManualCapture` | `Boolean`                             | `null`  |             |
 | `branding`        | `Boolean`                             | `null`  |             |
+| `showGuide`       | `Boolean`                             | `null`  | Show MRZ target guide. |
+| `showOcrGuide`    | `Boolean`                             | `null`  | Show OCR target guide. |
+| `xGuide`          | `Number`                              | `null`  | Sets MRZ and OCR target guide's offset horizontally. Takes values 0.0-1.0.|
+| `yGuide`          | `Number `                             | `null`  | Sets MRZ and OCR target guide's offset vertically. Takes values 0.0-1.0.|
+| `widthGuide`      | `Number `                             | `null`  | Sets the width of target guide for MRZ and OCR.|
+| `heightGuide`     | `Number `                             | `null`  | Sets the height of target guide for MRZ and OCR.|
 
 **Static properties:**
 
