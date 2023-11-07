@@ -6,11 +6,10 @@
   - [`Config`][Config]
   - [`Fonts`][Fonts]
   - [`ImageResultType`][ImageResultType]
-  - [`Modes`][Modes]
   - [`MrzFormat`][MrzFormat]
   - [`ScannerOptions`][ScannerOptions]
   - [`ScannerSize`][ScannerSize]
-  - [`ScannerType`][ScannerType]
+  - [`OCROptions`][OCROptions]
 
 - `org.idpass.smartscanner.lib.extensions`
   - [`Context`][Context]
@@ -77,6 +76,25 @@ Data class to hold configuration for barcode scanning.
 | `BarcodeOptions.default`           | [`BarcodeOptions`][BarcodeOptions] | Default barcode options. |
 | `BarcodeOptoins.defaultIdPassLite` | [`BarcodeOptions`][BarcodeOptions] | Default barcode options for ID PASS Lite scanning. |
 
+### `org.idpass.smartscanner.lib.config.OCROptions`
+
+Data class to hold configuration for the SmartScanner user interface.
+
+**Constructor parameters:**
+
+| Parameter         | Type                                  | Default | Description |
+| ----------------- | :-----------------------------------: | :-----: | ----------- |
+| `regex`           | `String`                              | `null`  |  returns text if it matches regex.|
+| `type`            | `String`                              | `null`  |             |
+| `analyzeStart`    | [`ImageResultType`][ImageResultType]  | `null`  |  Delays analyzing the image to give time for user to focus.|
+
+**Static properties:**
+
+| Property                           | Type                               | Description |
+| ---------------------------------- | :--------------------------------: | ----------- |
+| `OCROptions.default`               | [`OCROptions `][OCROptions]        | Default OCR options. |
+
+
 ### `org.idpass.smartscanner.lib.config.Config`
 
 Data class to hold configuration for the SmartScanner user interface.
@@ -117,10 +135,13 @@ Enumeration of supported image result types.
 
 Enumeration of supported SmartScanner capturing mode.
 
-- `Modes.BARCODE` : Capture barcode and ID PASS Lite cards.
+- `Modes.BARCODE` : Capture barcodes.
+- `Modes.IDPASS_LITE` : Capture ID PASS Lite cards.
+- `Modes.PDF_417` : Capture PDF417.
 - `Modes.MRZ` : Capture MRZ.
-
-### `org.idpass.smartscanner.lib.config.MrzFormat`
+- `Modes.OCR` : Capture OCR.
+- `Modes.NFC_SCAN` : Capture NFC.
+- `Modes.QRCODE` : Capture QRCode.
 
 Enumeration of supported MRZ formats.
 
@@ -173,24 +194,6 @@ Enumeration of supported sizes for the scanner UI.
 - `ScannerSize.MEDIUM`
 - `ScannerSize.LARGE`
 - `ScannerSize.CUSTOM_QR`
-
-### `org.idpass.smartscanner.lib.config.ScannerType`
-
-Enumeration of supported scanner types.
-
-- `ScannerType.BARCODE` : For barcode scanning.
-- `ScannerType.IDPASS_LITE` : For ID PASS Lite scanning.
-- `ScannerType.MRZ` : For MRZ scanning.
-
-**Static properties:**
-
-| Property                        | Type                               | Description |
-| ------------------------------- | :--------------------------------: | ----------- |
-| `ScannerType.barcodeOptions`    | [`ScannerOptions`][ScannerOptions] | Default options when scanning for barcode. |
-| `ScannerType.idPassLiteOptions` | [`ScannerOptions`][ScannerOptions] | Default options when scanning ID PASS Lite cards. |
-| `ScannerType.mrzOptions`        | [`ScannerOptions`][ScannerOptions] | Default options when scanning for MRZ. |
-
------
 
 ### `org.idpass.smartscanner.lib.extensions.Context`
 
@@ -298,7 +301,7 @@ Extends the `String` class with additional methods.
 [MrzFormat]: #orgidpasssmartscannerlibconfigmrzformat
 [ScannerOptions]: #orgidpasssmartscannerlibconfigscanneroptions
 [ScannerSize]: #orgidpasssmartscannerlibconfigscannersize
-[ScannerType]: #orgidpasssmartscannerlibconfigscannertype
+[OCROPtions]: #orgidpasssmartscannerlibconfigocroptions
 
 [Context]: #orgidpasssmartscannerlibextensionscontext
 [Image]: #orgidpasssmartscannerlibextensionsimage
